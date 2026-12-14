@@ -1,0 +1,1 @@
+import{W as a}from"./index.D1CJCWBq.js";import"./vendor-ui.qF0XmAr_.js";import"./vendor-ai.D5BaGjT3.js";import"./vendor-zod.Cj5Hw3Fq.js";class s extends a{async show(t){if(typeof document<"u"){let o=2e3;t.duration&&(o=t.duration==="long"?3500:2e3);const e=document.createElement("pwa-toast");e.duration=o,e.message=t.text,document.body.appendChild(e)}}}export{s as ToastWeb};
