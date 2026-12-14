@@ -1,0 +1,1 @@
+{"name":"Chatbox","short_name":"Chatbox","description":"Chat with AI models in your browser.","start_url":"./","display":"standalone","background_color":"#ffffff","theme_color":"#000000","lang":"en","scope":"./","icons":[{"src":"./icon-192.webp","sizes":"192x192","type":"image/webp"},{"src":"./icon-512.webp","sizes":"512x512","type":"image/webp"}]}
